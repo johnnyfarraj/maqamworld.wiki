@@ -21,3 +21,8 @@ this is a numbered list
 This is normal text
 > this line is indented
 
+This is **BOLD**
+
+This is _ITALIC_
+
+This `word` is what?
