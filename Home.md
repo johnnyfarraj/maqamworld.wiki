@@ -6,4 +6,18 @@ Welcome to the maqamworld wiki!
 
 ### This is a Header 3
 
-This is a [text](http://maqamworld.com)
+This is a [link](http://maqamworld.com)
+
+This is a bullet list
+* bullet 1
+* bullet 2
+* bullet 3
+
+this is a numbered list
+1. item 1
+1. item 2
+1. item 3
+
+This is normal text
+> this line is indented
+
