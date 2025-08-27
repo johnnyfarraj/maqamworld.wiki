@@ -25,4 +25,6 @@ This is **BOLD**
 
 This is _ITALIC_
 
-This `word` is what?
+This `word` is highlighted
+
+this is an image: ![oud](https://maqamworld.com/img/taoufiq_oud.png)
