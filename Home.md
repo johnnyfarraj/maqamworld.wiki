@@ -28,3 +28,7 @@ This is _ITALIC_
 This `word` is highlighted
 
 this is an image: ![oud](https://maqamworld.com/img/taoufiq_oud.png)
+
+below this is a horizontal line:
+***
+
